@@ -30,6 +30,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.21462383
     description: Version DOI for v1.0.0 (this release).
+  - type: doi
+    value: 10.5281/zenodo.21462382
+    description: Concept DOI (resolves to the latest release).
 keywords:
   - conversational AI
   - decoding strategies
