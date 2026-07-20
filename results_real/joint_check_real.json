@@ -1,0 +1,31 @@
+{
+  "thresholds_met": {
+    "N_lex >= theta_N": true,
+    "N_sem >= theta_Nsem": true,
+    "C_sty >= theta_C": true
+  },
+  "contrasts_median_and_CI": {
+    "N_vs_low_variance": [
+      0.1391286433056298,
+      0.09070907018381912,
+      0.2343414810068578
+    ],
+    "C_vs_randomness_matched": [
+      -0.007086156039206037,
+      -0.04701623278071976,
+      0.03238311854860021
+    ],
+    "C_vs_novelty_only": [
+      -0.013665673105387688,
+      -0.05677555110047694,
+      0.033219926865978876
+    ],
+    "N_vs_consistency_only": [
+      0.053574460874824426,
+      0.00777642829497057,
+      0.07497704893538226
+    ]
+  },
+  "outside_sampling_envelope": true,
+  "note": "pilot scale: contrasts are bootstrap medians with 95% CIs over few conversations; the pre-registered confirmatory grid with powered seed counts remains future work"
+}

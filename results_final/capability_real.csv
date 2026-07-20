@@ -1,0 +1,5 @@
+arm,hits,n,accuracy,wilson_lo,wilson_hi,tost_p_vs_mechanism
+mechanism,147,150,0.9800,0.9429,0.9932,
+low_variance,150,150,1.0000,0.9750,1.0000,0.0000
+randomness_matched,142,150,0.9467,0.8983,0.9727,0.0010
+memory_reset,147,150,0.9800,0.9429,0.9932,0.0000

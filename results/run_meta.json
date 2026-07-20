@@ -1,0 +1,16 @@
+{
+  "master_seed": 20260711,
+  "calibration_seed": 21260711,
+  "confirmatory_seed": 22260711,
+  "n_conversations_per_arm": 8,
+  "n_turns": 24,
+  "n_twin_pairs_per_mode": 12,
+  "twin_turns": 40,
+  "statespace": {
+    "n_steps": 40,
+    "n_pairs": 48
+  },
+  "base_model": "SyntheticBaseModel (pipeline validation only)",
+  "python": "3.12.11",
+  "platform": "macOS-26.5.2-arm64-arm-64bit"
+}

@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Entropy Prototype: reference implementation and pre-registered evaluation artifact for identity as accumulated selection"
+abstract: >-
+  Reference implementation and frozen-protocol evaluation artifact for the
+  Entropy paper (Paper 2 of the Perceived AGI series): an accumulated-selection
+  wrapper over a fixed base language model (persistent style-and-attention
+  state, oversized ambient stream, joint novelty-and-identity selection), a
+  hash-frozen LLM-free twin-divergence prediction, a stylometric and lexical
+  metric suite with validity controls, seven evaluation arms, a seeded
+  synthetic stand-in base model, a revision-pinned MLX adapter for open-weight
+  models, and the complete archived results of the staged real-model program
+  (pilot, renderer gate, powered grid, final pre-registered grid with frozen
+  inference). Machine-scored only; the registered joint novelty-consistency
+  criterion and twin separation failed on the tested real model, and the
+  negative results are archived.
+type: software
+authors:
+  - family-names: Cochinescu
+    given-names: Sebastian
+    affiliation: University of Bucharest
+    email: sebastian.cochinescu@drd.unibuc.ro
+    orcid: "https://orcid.org/0009-0006-1436-4819"
+license: MIT
+version: 1.0.0
+doi: 10.5281/zenodo.21462383
+date-released: "2026-07-20"
+repository-code: "https://github.com/cochinescu/entropy-prototype"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.21462383
+    description: Version DOI for v1.0.0 (this release).
+keywords:
+  - conversational AI
+  - decoding strategies
+  - response selection
+  - persona consistency
+  - stylometry
+  - pre-registration
+  - negative results
+  - reference implementation
+preferred-citation:
+  type: article
+  title: "Entropy in Conversational AI: Structured Unpredictability as Inferrable Interiority"
+  authors:
+    - family-names: Cochinescu
+      given-names: Sebastian
+      affiliation: University of Bucharest
+      orcid: "https://orcid.org/0009-0006-1436-4819"
+  year: 2026
+  # doi/url to be added when the arXiv record is live

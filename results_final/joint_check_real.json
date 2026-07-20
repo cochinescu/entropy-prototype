@@ -1,0 +1,44 @@
+{
+  "thresholds_met": {
+    "N_lex >= theta_N": true,
+    "N_sem >= theta_Nsem": true,
+    "C_sty >= theta_C": true
+  },
+  "contrasts_median_and_CI": {
+    "N_vs_low_variance": [
+      0.07141480366118047,
+      0.05671052404347588,
+      0.09804456312608499
+    ],
+    "C_vs_randomness_matched": [
+      -0.003998177946242021,
+      -0.022257207196315618,
+      0.008119376296902707
+    ],
+    "C_vs_novelty_only": [
+      0.005954588227798485,
+      -0.010202197888790367,
+      0.024997365796777186
+    ],
+    "N_vs_consistency_only": [
+      0.026324479613953233,
+      0.01852208895177653,
+      0.03495174591633566
+    ]
+  },
+  "contrast_p_holm": {
+    "N_vs_low_variance": 0.00039996000399960006,
+    "N_vs_consistency_only": 0.00039996000399960006,
+    "C_vs_novelty_only": 0.5529447055294471,
+    "C_vs_randomness_matched": 0.7539246075392461
+  },
+  "contrasts_pass_holm05": {
+    "N_vs_low_variance": true,
+    "N_vs_consistency_only": true,
+    "C_vs_novelty_only": false,
+    "C_vs_randomness_matched": false
+  },
+  "outside_sampling_envelope": true,
+  "joint_check_pass": false,
+  "note": "final grid: run-time unrestricted permutation tests, Holm-corrected, n=56 conversations/arm; the FROZEN primary inference (paired sign-flip scheme, equivalence rules) is scripts/finalgrid_analysis.py"
+}

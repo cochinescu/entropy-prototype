@@ -1,0 +1,42 @@
+{
+  "model": "mlx-community/Qwen2.5-0.5B-Instruct-4bit",
+  "master_seed": 20260712,
+  "calibration_seed": 21260712,
+  "confirmatory_seed": 22260712,
+  "n_turns": 12,
+  "final_window": 6,
+  "n_candidates": 4,
+  "cal_conversations": 4,
+  "conf_conversations": 6,
+  "grid": [
+    [
+      0.4,
+      0.9
+    ],
+    [
+      0.9,
+      0.9
+    ],
+    [
+      1.5,
+      0.9
+    ],
+    [
+      0.9,
+      0.7
+    ]
+  ],
+  "twin_pairs_per_mode": 4,
+  "twin_turns": 24,
+  "twin_checkpoints": [
+    0,
+    8,
+    16,
+    24
+  ],
+  "twin_probes": 3,
+  "probe_batch": 12,
+  "smoke": false,
+  "python": "3.12.11",
+  "platform": "macOS-26.5.2-arm64-arm-64bit"
+}

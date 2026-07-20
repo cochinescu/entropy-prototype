@@ -1,0 +1,44 @@
+{
+  "thresholds_met": {
+    "N_lex >= theta_N": true,
+    "N_sem >= theta_Nsem": true,
+    "C_sty >= theta_C": true
+  },
+  "contrasts_median_and_CI": {
+    "N_vs_low_variance": [
+      0.09222243101976046,
+      0.060423416398664505,
+      0.12255420998384947
+    ],
+    "C_vs_randomness_matched": [
+      -0.009602756724020223,
+      -0.037602349918747995,
+      0.010917646616370577
+    ],
+    "C_vs_novelty_only": [
+      -0.004927929180565727,
+      -0.028482470097660133,
+      0.013701420971368625
+    ],
+    "N_vs_consistency_only": [
+      0.020401375488666385,
+      0.006587612722486189,
+      0.03669206384764183
+    ]
+  },
+  "contrast_p_holm": {
+    "N_vs_low_variance": 0.00039996000399960006,
+    "N_vs_consistency_only": 0.0014998500149985001,
+    "C_vs_novelty_only": 1.0,
+    "C_vs_randomness_matched": 1.0
+  },
+  "contrasts_pass_holm05": {
+    "N_vs_low_variance": true,
+    "N_vs_consistency_only": true,
+    "C_vs_novelty_only": false,
+    "C_vs_randomness_matched": false
+  },
+  "outside_sampling_envelope": true,
+  "joint_check_pass": false,
+  "note": "powered grid: one-sided permutation tests, Holm-corrected, n=24 conversations/arm"
+}

@@ -1,0 +1,95 @@
+{
+  "seed": 20260715,
+  "alpha": 0.05,
+  "sme_c": 0.02,
+  "planning_effects": {
+    "N_vs_low_variance": [
+      0.06,
+      0.0549
+    ],
+    "N_vs_consistency_only": [
+      0.015,
+      0.0255
+    ],
+    "C_vs_randomness_matched": [
+      0.02,
+      0.0317
+    ],
+    "C_vs_novelty_only": [
+      0.02,
+      0.04
+    ]
+  },
+  "twin_effect_model": {
+    "p_zero": 0.5,
+    "nonzero_mu": 0.039,
+    "nonzero_sd": 0.013
+  },
+  "d1_contrast_power_holm": {
+    "32": {
+      "N_vs_low_variance": 0.9995,
+      "N_vs_consistency_only": 0.842,
+      "C_vs_randomness_matched": 0.888,
+      "C_vs_novelty_only": 0.7435
+    },
+    "40": {
+      "N_vs_low_variance": 1.0,
+      "N_vs_consistency_only": 0.918,
+      "C_vs_randomness_matched": 0.9535,
+      "C_vs_novelty_only": 0.85
+    },
+    "48": {
+      "N_vs_low_variance": 1.0,
+      "N_vs_consistency_only": 0.9575,
+      "C_vs_randomness_matched": 0.978,
+      "C_vs_novelty_only": 0.8965
+    },
+    "56": {
+      "N_vs_low_variance": 1.0,
+      "N_vs_consistency_only": 0.9805,
+      "C_vs_randomness_matched": 0.9895,
+      "C_vs_novelty_only": 0.9405
+    }
+  },
+  "d2_equivalence_power": {
+    "32": 0.671,
+    "40": 0.7235,
+    "48": 0.801,
+    "56": 0.859,
+    "64": 0.897
+  },
+  "d3_twin_power": {
+    "10": {
+      "signflip_power": 0.6395,
+      "ci_excludes_zero": 0.857
+    },
+    "12": {
+      "signflip_power": 0.7985,
+      "ci_excludes_zero": 0.916
+    },
+    "16": {
+      "signflip_power": 0.967,
+      "ci_excludes_zero": 0.987
+    }
+  },
+  "d4_estimator_calibration": {
+    "null_mean_estimate": 0.005967750933097006,
+    "null_p95_estimate": 0.010045763145402379,
+    "null_frac_exact_zero": 0.0,
+    "separation": {
+      "0.01": {
+        "mean_estimate": 0.00729925785330458,
+        "bias_vs_true_mean_absdiff": -0.0027007421466954205
+      },
+      "0.03": {
+        "mean_estimate": 0.0175232845267631,
+        "bias_vs_true_mean_absdiff": -0.0124767154732369
+      },
+      "0.05": {
+        "mean_estimate": 0.034476400338234715,
+        "bias_vs_true_mean_absdiff": -0.015523599661765287
+      }
+    },
+    "note": "sigma=0.05 approximates observed per-candidate profile spread; clip makes the estimator conservative (downward-biased), never anti-conservative"
+  }
+}

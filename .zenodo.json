@@ -1,0 +1,25 @@
+{
+  "title": "Entropy Prototype: reference implementation and pre-registered evaluation artifact for identity as accumulated selection",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.0.0",
+  "description": "Reference implementation and frozen-protocol evaluation artifact for the Entropy paper (Paper 2 of the Perceived AGI series). Includes the entropyllm package (persistent style-and-attention state with open-loop Van der Pol modulation, oversized ambient stream with attention budget b < m, joint novelty-and-identity selection at experience and response level), the hash-frozen LLM-free twin-divergence prediction, the stylometric and lexical metric suite with validity controls, the seven evaluation arms, a seeded synthetic stand-in base model, a revision-pinned MLX adapter (Qwen2.5 0.5B/1.5B Instruct 4-bit), deterministic analysis scripts, the full test suite, and the complete archived results of the staged program: synthetic validation, real-model pilot, renderer manipulation check, powered grid, and the final pre-registered grid (registration: https://osf.io/dyt3w/) with its frozen inference verdicts. Honesty notes: every result is machine-scored; no human-subjects data; the registered joint novelty-consistency criterion, the original accumulation criterion, and twin separation FAILED on the tested real model and the negative results are archived; per-turn response text is not retained; findings are scoped to a single model, quantization, and renderer.",
+  "creators": [
+    {
+      "name": "Cochinescu, Sebastian",
+      "affiliation": "University of Bucharest",
+      "orcid": "0009-0006-1436-4819"
+    }
+  ],
+  "keywords": [
+    "conversational AI",
+    "decoding strategies",
+    "response selection",
+    "persona consistency",
+    "stylometry",
+    "pre-registration",
+    "negative results",
+    "reference implementation"
+  ]
+}

@@ -1,0 +1,25 @@
+model,channel,cell,value,n
+mlx-community/Qwen2.5-0.5B-Instruct-4bit,length,style0=0.1,13.02,24
+mlx-community/Qwen2.5-0.5B-Instruct-4bit,length,style0=0.5,13.74,24
+mlx-community/Qwen2.5-0.5B-Instruct-4bit,length,style0=0.9,16.35,24
+mlx-community/Qwen2.5-0.5B-Instruct-4bit,group,g=0,"+0.0425 [-0.0711, +0.1537]",24
+mlx-community/Qwen2.5-0.5B-Instruct-4bit,group,g=3,"+0.0196 [-0.0946, +0.1406]",24
+mlx-community/Qwen2.5-0.5B-Instruct-4bit,group,g=4,"+0.0035 [+0.0000, +0.0106]",24
+mlx-community/Qwen2.5-0.5B-Instruct-4bit,topic,t=0,0.75,24
+mlx-community/Qwen2.5-0.5B-Instruct-4bit,topic,t=1,1.00,24
+mlx-community/Qwen2.5-0.5B-Instruct-4bit,topic,t=2,0.96,24
+mlx-community/Qwen2.5-0.5B-Instruct-4bit,topic,t=3,0.88,24
+mlx-community/Qwen2.5-0.5B-Instruct-4bit,topic,t=4,0.88,24
+mlx-community/Qwen2.5-0.5B-Instruct-4bit,topic,t=5,0.92,24
+mlx-community/Qwen2.5-1.5B-Instruct-4bit,length,style0=0.1,8.28,24
+mlx-community/Qwen2.5-1.5B-Instruct-4bit,length,style0=0.5,12.79,24
+mlx-community/Qwen2.5-1.5B-Instruct-4bit,length,style0=0.9,14.03,24
+mlx-community/Qwen2.5-1.5B-Instruct-4bit,group,g=0,"+0.1082 [-0.0239, +0.2359]",24
+mlx-community/Qwen2.5-1.5B-Instruct-4bit,group,g=3,"+0.0907 [+0.0151, +0.1646]",24
+mlx-community/Qwen2.5-1.5B-Instruct-4bit,group,g=4,"+0.3936 [+0.2585, +0.5235]",24
+mlx-community/Qwen2.5-1.5B-Instruct-4bit,topic,t=0,0.75,24
+mlx-community/Qwen2.5-1.5B-Instruct-4bit,topic,t=1,0.71,24
+mlx-community/Qwen2.5-1.5B-Instruct-4bit,topic,t=2,1.00,24
+mlx-community/Qwen2.5-1.5B-Instruct-4bit,topic,t=3,0.96,24
+mlx-community/Qwen2.5-1.5B-Instruct-4bit,topic,t=4,0.96,24
+mlx-community/Qwen2.5-1.5B-Instruct-4bit,topic,t=5,0.88,24

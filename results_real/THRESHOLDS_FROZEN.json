@@ -1,0 +1,24 @@
+{
+  "theta_N": 0.95,
+  "theta_Nsem": 0.0,
+  "theta_C": 0.7,
+  "rule": "floor-to-0.05 of the calibration 25th percentile, per axis and per novelty variant (pre-registered)",
+  "calibration_N": [
+    0.9663780663780663,
+    0.9708129683936136,
+    0.9565928710665554,
+    0.9487020843645162
+  ],
+  "calibration_Nsem": [
+    0.0,
+    0.017595468166680672,
+    0.0,
+    0.16666666666666666
+  ],
+  "calibration_C": [
+    0.8515217153282397,
+    0.7413081351000711,
+    0.7399877798568113,
+    0.7861602759120943
+  ]
+}

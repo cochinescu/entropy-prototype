@@ -1,0 +1,96 @@
+{
+  "source": "derived deterministically from results_powered/ CSVs; seeds fixed in scripts/posthoc_inference.py",
+  "note": "post-data corrective/addendum analyses reported in the manuscript alongside the run-time joint_check_real.json values",
+  "paired_signflip_contrasts": {
+    "N_vs_low_variance": {
+      "median_paired_diff": 0.09145000000000003,
+      "paired_bootstrap_ci95": [
+        0.05940000000000001,
+        0.11140000000000005
+      ],
+      "p_raw": 0.00029997000299970003,
+      "n_pairs": 24,
+      "p_holm": 0.0011998800119988001
+    },
+    "C_vs_randomness_matched": {
+      "median_paired_diff": -0.018699999999999994,
+      "paired_bootstrap_ci95": [
+        -0.02960000000000007,
+        0.0047000000000000375
+      ],
+      "p_raw": 0.9959004099590041,
+      "n_pairs": 24,
+      "p_holm": 1.0
+    },
+    "C_vs_novelty_only": {
+      "median_paired_diff": 4.999999999999449e-05,
+      "paired_bootstrap_ci95": [
+        -0.018350000000000033,
+        0.02639999999999998
+      ],
+      "p_raw": 0.5066493350664933,
+      "n_pairs": 24,
+      "p_holm": 1.0
+    },
+    "N_vs_consistency_only": {
+      "median_paired_diff": 0.021249999999999936,
+      "paired_bootstrap_ci95": [
+        0.006500000000000061,
+        0.033399999999999985
+      ],
+      "p_raw": 0.00029997000299970003,
+      "n_pairs": 24,
+      "p_holm": 0.0011998800119988001
+    }
+  },
+  "twin_floor_difference": {
+    "median_paired_final_diff": 0.01429,
+    "bootstrap_ci95": [
+      0.0,
+      0.04414
+    ],
+    "p_signflip_onesided": 0.125,
+    "n_confirmatory_pairs": 6,
+    "criterion": "CI excludes 0",
+    "met": false
+  },
+  "half_full_ratio_bootstrap": {
+    "observed_half_full_ratio": 0.4338363319791062,
+    "bootstrap_ci95": [
+      0.09873708381171067,
+      3.1802721088435377
+    ],
+    "n_valid_resamples": 9034,
+    "frozen_band": [
+      0.5720000000000001,
+      0.972
+    ],
+    "band_excluded": false
+  },
+  "capability_wilson_bound_equivalence": {
+    "mechanism_vs_low_variance": {
+      "diff_bound": [
+        -0.036800000000000055,
+        0.023800000000000043
+      ],
+      "margin": 0.1,
+      "within_margin": true
+    },
+    "mechanism_vs_randomness_matched": {
+      "diff_bound": [
+        -0.035600000000000076,
+        0.035600000000000076
+      ],
+      "margin": 0.1,
+      "within_margin": true
+    },
+    "mechanism_vs_memory_reset": {
+      "diff_bound": [
+        -0.035600000000000076,
+        0.035600000000000076
+      ],
+      "margin": 0.1,
+      "within_margin": true
+    }
+  }
+}

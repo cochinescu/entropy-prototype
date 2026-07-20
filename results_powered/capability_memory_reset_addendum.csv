@@ -1,0 +1,2 @@
+arm,hits,n,accuracy,wilson_lo,wilson_hi,tost_p_vs_mechanism,note
+memory_reset,149,150,0.9933,0.9632,0.9988,0.000000,addendum run post-review: same frozen probes/margin/seeds as the powered R4; completes the handoff pair (mechanism vs memory_reset)

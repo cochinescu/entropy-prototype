@@ -1,0 +1,145 @@
+{
+  "master_seed": 20260716,
+  "alpha": 0.05,
+  "sme_c": 0.02,
+  "a1_contrasts_paired": {
+    "N_vs_low_variance": {
+      "median_paired_diff": 0.07319999999999999,
+      "paired_bootstrap_ci95": [
+        0.05714999999999998,
+        0.10305000000000003
+      ],
+      "p_raw": 9.999000099990002e-05,
+      "n_pairs": 56,
+      "p_holm": 0.00039996000399960006,
+      "established": true
+    },
+    "C_vs_randomness_matched": {
+      "median_paired_diff": -0.005950000000000011,
+      "paired_bootstrap_ci95": [
+        -0.016699999999999993,
+        0.007999999999999952
+      ],
+      "p_raw": 0.7056294370562943,
+      "n_pairs": 56,
+      "p_holm": 0.9165083491650835,
+      "established": false,
+      "equivalent_to_zero_at_sme": true
+    },
+    "C_vs_novelty_only": {
+      "median_paired_diff": 0.0011499999999999844,
+      "paired_bootstrap_ci95": [
+        -0.008649999999999991,
+        0.021350000000000036
+      ],
+      "p_raw": 0.45825417458254175,
+      "n_pairs": 56,
+      "p_holm": 0.9165083491650835,
+      "established": false,
+      "equivalent_to_zero_at_sme": false
+    },
+    "N_vs_consistency_only": {
+      "median_paired_diff": 0.022699999999999998,
+      "paired_bootstrap_ci95": [
+        0.017800000000000038,
+        0.03359999999999996
+      ],
+      "p_raw": 9.999000099990002e-05,
+      "n_pairs": 56,
+      "p_holm": 0.00039996000399960006,
+      "established": true
+    }
+  },
+  "a3_semantic_guard": {
+    "median_paired_diff": -0.004,
+    "ci95": [
+      -0.0162,
+      0.0
+    ],
+    "noninferiority_margin": -0.05,
+    "guard_holds": true
+  },
+  "a4_accumulation": {
+    "median_paired_diff": 0.027900000000000036,
+    "ci95": [
+      0.01789999999999997,
+      0.03949999999999998
+    ],
+    "p_onesided": 9.999000099990002e-05,
+    "accumulation_supported": true,
+    "equivalent_to_zero_at_sme": false
+  },
+  "a5_twins": {
+    "n_confirmatory_pairs": 16,
+    "checkpoints": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "mean_paired_final_diff": 0.002994374999999999,
+    "ci95": [
+      -0.011231265625000002,
+      0.018993703124999987
+    ],
+    "p_signflip_onesided": 0.35796420357964204,
+    "separation_established": false,
+    "mean_curve_half_full_ratio": 1.3299202834366695,
+    "ratio_ci95": [
+      0.8019850453481057,
+      2.963172137959035
+    ],
+    "frozen_band": [
+      0.5720000000000001,
+      0.972
+    ],
+    "shape_verdict": "not established",
+    "mean_curve_curvature": "saturating",
+    "curvature_bootstrap_fractions": {
+      "saturating": 0.9987,
+      "linear": 0.0013
+    },
+    "curvature_established": true,
+    "curvature_top_class": "saturating"
+  },
+  "a6_capability_paired": {
+    "mechanism_vs_low_variance": {
+      "mean_paired_diff": -0.02,
+      "items_bootstrap_ci95": [
+        -0.04666666666666667,
+        0.0
+      ],
+      "margin": 0.1,
+      "equivalent": true,
+      "n_items": 150
+    },
+    "mechanism_vs_memory_reset": {
+      "mean_paired_diff": 0.0,
+      "items_bootstrap_ci95": [
+        0.0,
+        0.0
+      ],
+      "margin": 0.1,
+      "equivalent": true,
+      "n_items": 150
+    },
+    "mechanism_vs_randomness_matched": {
+      "mean_paired_diff": 0.03333333333333333,
+      "items_bootstrap_ci95": [
+        0.006666666666666667,
+        0.06666666666666667
+      ],
+      "margin": 0.1,
+      "equivalent": true,
+      "n_items": 150
+    },
+    "joint_all_equivalent_IUT": true
+  },
+  "a0_joint_check": {
+    "informative_thresholds_met": true,
+    "semantic_guard_holds": true,
+    "outside_sampling_envelope": true,
+    "all_four_contrasts_established": false,
+    "joint_pass": false
+  }
+}
