@@ -51,4 +51,10 @@ preferred-citation:
       affiliation: University of Bucharest
       orcid: "https://orcid.org/0009-0006-1436-4819"
   year: 2026
-  # doi/url to be added when the arXiv record is live
+  doi: 10.48550/arXiv.2609.19044
+  url: "https://arxiv.org/abs/2609.19044"
+  identifiers:
+    - type: other
+      value: "arXiv:2609.19044"
+      description: "arXiv preprint, cs.CL with cs.HC cross-list (v1, submitted 2026-07-20, announced 2026-09-17)"
+  notes: "arXiv preprint. Paper 2 of the Perceived AGI series; companion framework paper arXiv:2607.15883."

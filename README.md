@@ -89,8 +89,9 @@ evaluated.
 ## Citation and archive
 
 This repository is the extracted, citable artifact for *Entropy in
-Conversational AI: Structured Unpredictability as Inferrable Interiority*
-(Paper 2 of the Perceived AGI series; the framework paper is
+Conversational AI: Structured Unpredictability as Inferrable Interiority*,
+[arXiv:2609.19044](https://arxiv.org/abs/2609.19044) (Paper 2 of the
+Perceived AGI series; the framework paper is
 [arXiv:2607.15883](https://arxiv.org/abs/2607.15883)). Cite via
 `CITATION.cff`. Archived at Zenodo:
 [doi:10.5281/zenodo.21462383](https://doi.org/10.5281/zenodo.21462383).

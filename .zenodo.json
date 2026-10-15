@@ -21,5 +21,18 @@
     "pre-registration",
     "negative results",
     "reference implementation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.48550/arXiv.2609.19044",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://github.com/cochinescu/entropy-prototype/tree/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
   ]
 }
